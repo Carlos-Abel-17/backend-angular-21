@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "rol": "admin",
+      "permisos": [
+        "dashboard:read",
+        "dashboard:write",
+        "usuarios:read",
+        "usuarios:write",
+        "usuarios:delete",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write",
+        "pedidos:delete",
+        "reportes:read",
+        "reportes:write",
+        "configuracion:read",
+        "configuracion:write"
+      ],
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "María González",
+      "email": "manager@example.com",
+      "password": "manager123",
+      "rol": "manager",
+      "permisos": [
+        "dashboard:read",
+        "usuarios:read",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write",
+        "reportes:read",
+        "reportes:write"
+      ],
+      "activo": true
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Rodríguez",
+      "email": "vendedor@example.com",
+      "password": "vendedor123",
+      "rol": "vendedor",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write"
+      ],
+      "activo": true
+    },
+    {
+      "id": 4,
+      "nombre": "Ana Martínez",
+      "email": "viewer@example.com",
+      "password": "viewer123",
+      "rol": "viewer",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "reportes:read"
+      ],
+      "activo": true
+    },
+    {
+      "id": 5,
+      "nombre": "Pedro Sánchez",
+      "email": "vendedor2@example.com",
+      "password": "password123",
+      "rol": "vendedor",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write"
+      ],
+      "activo": true
+    },
+    {
+      "id": 6,
+      "nombre": "Laura Fernández",
+      "email": "inactivo@example.com",
+      "password": "test123",
+      "rol": "viewer",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "reportes:read"
+      ],
+      "activo": false
+    }
+  ]
+}

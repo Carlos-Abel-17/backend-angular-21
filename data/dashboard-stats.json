@@ -1,0 +1,28 @@
+{
+  "usuariosActivos": {
+    "total": 1247,
+    "cambioPorcentual": 12.5,
+    "tendencia": "up",
+    "periodo": "último mes"
+  },
+  "ventasTotales": {
+    "total": 45890.50,
+    "moneda": "USD",
+    "cambioPorcentual": 8.3,
+    "tendencia": "up",
+    "periodo": "último mes"
+  },
+  "pedidos": {
+    "total": 342,
+    "cambioPorcentual": -2.1,
+    "tendencia": "down",
+    "periodo": "último mes"
+  },
+  "tasaConversion": {
+    "porcentaje": 3.24,
+    "cambioPorcentual": 0.5,
+    "tendencia": "up",
+    "periodo": "último mes"
+  },
+  "ultimaActualizacion": "2026-01-23T10:30:00Z"
+}

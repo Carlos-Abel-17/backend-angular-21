@@ -1,0 +1,134 @@
+{
+  "roles": [
+    {
+      "id": "admin",
+      "nombre": "Administrador",
+      "descripcion": "Acceso completo al sistema con todos los permisos",
+      "permisos": [
+        "dashboard:read",
+        "dashboard:write",
+        "usuarios:read",
+        "usuarios:write",
+        "usuarios:delete",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write",
+        "pedidos:delete",
+        "reportes:read",
+        "reportes:write",
+        "configuracion:read",
+        "configuracion:write"
+      ]
+    },
+    {
+      "id": "manager",
+      "nombre": "Gerente",
+      "descripcion": "Puede gestionar ventas, reportes y ver usuarios, pero no puede eliminar usuarios",
+      "permisos": [
+        "dashboard:read",
+        "usuarios:read",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write",
+        "reportes:read",
+        "reportes:write"
+      ]
+    },
+    {
+      "id": "vendedor",
+      "nombre": "Vendedor",
+      "descripcion": "Puede gestionar ventas y pedidos, ver dashboard",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "ventas:write",
+        "pedidos:read",
+        "pedidos:write"
+      ]
+    },
+    {
+      "id": "viewer",
+      "nombre": "Visualizador",
+      "descripcion": "Solo lectura en dashboard, ventas y reportes",
+      "permisos": [
+        "dashboard:read",
+        "ventas:read",
+        "reportes:read"
+      ]
+    }
+  ],
+  "permisosDisponibles": [
+    {
+      "id": "dashboard:read",
+      "nombre": "Ver Dashboard",
+      "categoria": "dashboard"
+    },
+    {
+      "id": "dashboard:write",
+      "nombre": "Editar Dashboard",
+      "categoria": "dashboard"
+    },
+    {
+      "id": "usuarios:read",
+      "nombre": "Ver Usuarios",
+      "categoria": "usuarios"
+    },
+    {
+      "id": "usuarios:write",
+      "nombre": "Crear/Editar Usuarios",
+      "categoria": "usuarios"
+    },
+    {
+      "id": "usuarios:delete",
+      "nombre": "Eliminar Usuarios",
+      "categoria": "usuarios"
+    },
+    {
+      "id": "ventas:read",
+      "nombre": "Ver Ventas",
+      "categoria": "ventas"
+    },
+    {
+      "id": "ventas:write",
+      "nombre": "Crear/Editar Ventas",
+      "categoria": "ventas"
+    },
+    {
+      "id": "pedidos:read",
+      "nombre": "Ver Pedidos",
+      "categoria": "pedidos"
+    },
+    {
+      "id": "pedidos:write",
+      "nombre": "Crear/Editar Pedidos",
+      "categoria": "pedidos"
+    },
+    {
+      "id": "pedidos:delete",
+      "nombre": "Eliminar Pedidos",
+      "categoria": "pedidos"
+    },
+    {
+      "id": "reportes:read",
+      "nombre": "Ver Reportes",
+      "categoria": "reportes"
+    },
+    {
+      "id": "reportes:write",
+      "nombre": "Generar Reportes",
+      "categoria": "reportes"
+    },
+    {
+      "id": "configuracion:read",
+      "nombre": "Ver Configuración",
+      "categoria": "configuracion"
+    },
+    {
+      "id": "configuracion:write",
+      "nombre": "Editar Configuración",
+      "categoria": "configuracion"
+    }
+  ]
+}
